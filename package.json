@@ -12,10 +12,10 @@
 	"dependencies": {
 		"@actions/core": "^3.0.0",
 		"@actions/tool-cache": "^4.0.0",
-		"@types/node": "^26.0.0"
+		"@types/node": "^26.6.12"
 	},
 	"devDependencies": {
 		"esbuild": "^0.28.2",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	}
 }
